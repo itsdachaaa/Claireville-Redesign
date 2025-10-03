@@ -1,0 +1,226 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;  
+  background-color: #E8D1A7;
+}
+
+@font-face {
+    font-family: Scriledgeface;
+    src: url(fonts/Scriledgeface.otf);
+}
+
+@font-face {
+    font-family: Delius;
+    src: url(fonts/Delius.ttf);
+}
+
+#topTitle {
+ background-image: url(imgs/ranch.png);
+ width: 101vw;
+ height: auto;
+ overflow: hidden;
+ position: relative;
+ background-size: cover; 
+ background-position: center;
+ padding: 2em 0;
+ text-align: center;
+ margin-left: calc(50% - 50vw);
+ margin-top: 0;
+}
+
+.topTitle-text {
+  font-family: Scriledgeface;
+  font-size: 80px;
+  text-align: center;
+  font-weight:100;
+  margin-bottom: -20px;
+  margin-top: 20px;
+  color: #442D1C;
+}
+
+.topTitle-text1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  margin-top: 25px;
+  font-weight: 600;
+  text-align:center;
+  color: #743014;
+}
+
+#navBar {
+   width: fit-content;
+   margin: 0 auto;
+}
+
+#navBar ul {
+   display: flex;
+   list-style-type: none;
+   padding: 0;
+   margin: 0;
+}
+
+#navBar li {
+   background-color: #442D1C;
+   color: #fff;
+   padding: 10px 20px;
+   text-align: center;
+   cursor: pointer;
+   font-family: 'Montserrat', sans-serif;
+   border-radius:20px;
+   margin: 0 10px;
+   list-style:none;
+   font-size: clamp(0.8rem, 2vw, 1rem);
+}
+
+@media (max-width: 768px) {
+  #navBar ul {
+    flex-direction:row;
+    align-items: center;
+  }
+
+  #navBar li {
+    margin: 10px 0;
+  }
+}
+
+/* Hover effect */
+#navBar li:hover {
+   background-color: #346221;
+   color: #E8D1A7;
+}
+
+H2 {
+    font-size: 50px;
+    font-family: Delius;
+    margin-top: 10px;
+}
+
+H3 {
+    font-family: Delius;
+    font-size: 20px;
+    margin-bottom: -5px;
+}
+
+a.one:link {
+  color:white;
+  text-decoration: none;
+}
+
+a.one:visited {
+  color: #E8D1A7;
+  text-decoration: none;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.container img {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  display: block;
+  border-radius: 20px;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  margin-top: 19px;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.centered h2 {
+  font-size: clamp(2rem, 5vw, 10rem);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 0; 
+  font-family: Scriledgeface;
+  font-weight:100;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Create four equal columns that sits next to each other */
+.column {
+  flex: 25%;
+  max-width: 25%;
+  padding: 0 4px;
+}
+
+.column img {
+  margin-top: 8px;
+  height: auto;
+  display: block;
+  width: 100%;
+}
+
+/* Responsive layout - makes a two column-layout instead of four columns */
+@media screen and (max-width: 800px) {
+  .column {
+    flex: 50%;
+    max-width: 50%;
+  }
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .column {
+    flex: 100%;
+    max-width: 100%;
+  }
+}
+
+.image-wrapper {
+  overflow: hidden;
+  margin-top: 8px; 
+}
+
+/* Adds a smooth transition for the hover effect */
+.image-wrapper img {
+  transition: transform 0.3s ease-in-out;
+  display: block;
+}
+
+/* The hover effect itself */
+.image-wrapper:hover img {
+  transform: scale(1.1);
+}
+
+.footer {
+   background-color: #346221;
+   width: 101vw;
+   list-style-type: none;
+   margin: 0;
+   padding: 0;
+   display: flex;
+   justify-content: space-evenly;
+   border: 2px;
+   color: beige;
+   padding:10px;
+   margin-bottom:-10px;
+   margin-right:-10px;
+   margin-left:-10px;
+   margin-left: calc(50% - 50vw);
+   margin-top: 0;
+   font-family:"Montserrat", sans-serif;
+}
